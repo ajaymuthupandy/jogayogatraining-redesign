@@ -1,0 +1,18 @@
+{
+  "site": "jogayogatraining",
+  "originalUrl": "https://jogayogatraining.com",
+  "originalDomain": "jogayogatraining.com",
+  "siteType": "single-page",
+  "industry": "yoga-school",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": { "logoFont": "Berkshire Swash", "allowed": ["Berkshire Swash"], "maxFamilies": 1 },
+  "colours": { "brand": ["#4ca9ad", "#d8908f"], "maxBrandColours": 2 },
+  "header": { "behaviour": "sticky", "navMinPx": 16 },
+  "layout": { "maxSideMarginPx": 56, "maxSectionPaddingPx": 64, "maxFooterVh": 0.4, "footerFitsWithLastSection": true, "sectionsFitOneScreen": "single-page", "exemptSelectors": [] },
+  "content": { "copy": "short", "allowEyebrows": false, "allowNumberLabels": false },
+  "motion": { "scrollAnimations": "rich", "allowPinnedSections": false, "allowCursorEffects": false, "heroVideoControls": false },
+  "images": { "allowGeneratedImages": false },
+  "design": { "primary": "#12 Organic Modernism", "supporting": [], "layout": ["#62 Asymmetric Grid Design", "#65 Immersive Full-Screen UI"], "interaction": ["#16 3D / Spatial UI", "#71 Micro-interaction-Driven UI"] },
+  "notes": ["Berkshire Swash matches the decorative serif letterforms in the original logo and is used site-wide at the client's request.", "Original teal and coral with warm neutral backgrounds; all photos and video are original client assets."]
+}

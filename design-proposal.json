@@ -1,0 +1,13 @@
+{
+  "site": "jogayogatraining",
+  "industry": "yoga-school",
+  "style": { "primary": "#12 Organic Modernism", "supporting": [], "layout": ["#62 Asymmetric Grid Design", "#65 Immersive Full-Screen UI"], "interaction": ["#16 3D / Spatial UI", "#71 Micro-interaction-Driven UI"] },
+  "fonts": ["Berkshire Swash"],
+  "palette": ["#4ca9ad", "#d8908f", "#f5f0e7", "#203b38"],
+  "hero": "asymmetric cinematic video in a deep rounded organic frame with offset ivory typography panel and subtle pointer tilt",
+  "sections": ["cinematic video hero", "certification photo and orbital seal", "interactive program tabs with changing photography", "curriculum accordion and practice image", "asymmetric Bali experience mosaic", "3D teacher carousel", "pricing switcher with accommodation photography", "compact contact and footer"],
+  "motifs": ["concentric Om meditation rings derived from the circular logo"],
+  "components": ["ProgramTabs", "CurriculumAccordion", "TeacherCarousel", "PricingSwitcher", "TiltCard"],
+  "header": "sticky ivory, original circular logo left, sentence-case navigation right",
+  "footer": "compact deep forest with coral and teal details"
+}
